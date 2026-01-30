@@ -1,0 +1,27 @@
+# ==============================================================================
+#                    FACE MASK DETECTION - DEPENDENCIES
+# ==============================================================================
+
+# Core Deep Learning Framework
+tensorflow>=2.10.0
+
+# Numerical Computing
+numpy>=1.21.0
+
+# Computer Vision
+opencv-python>=4.5.0
+
+# Machine Learning Utilities
+scikit-learn>=1.0.0
+
+# Data Visualization
+matplotlib>=3.5.0
+
+# Web Application Framework
+streamlit>=1.28.0
+
+# Image Processing
+Pillow>=9.0.0
+
+# Data Handling (for session logs)
+pandas>=1.4.0
